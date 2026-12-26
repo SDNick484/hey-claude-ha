@@ -1,0 +1,12 @@
+# Keeps the action SHAs in .github/workflows/ current, in one pull request a week. hassfest and
+# hacs/action follow their default branches on purpose: they check against today's rules.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+      day: monday
+    groups:
+      actions:
+        patterns: ["*"]
